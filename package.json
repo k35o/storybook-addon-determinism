@@ -52,25 +52,25 @@
     "build-storybook": "storybook build"
   },
   "devDependencies": {
-    "@k8o/oxc-config": "0.4.0",
+    "@k8o/oxc-config": "1.1.1",
     "@storybook/addon-docs": "11.0.0",
     "@storybook/addon-vitest": "11.0.0",
     "@storybook/react-vite": "11.0.0",
-    "@types/node": "24.19.2",
+    "@types/node": "26.6.7",
     "@types/react": "19.3.1",
     "@types/react-dom": "19.3.0",
     "@typescript/native": "npm:typescript@7.0.2",
     "@vitejs/plugin-react": "6.3.0",
-    "@vitest/browser-playwright": "4.1.12",
+    "@vitest/browser-playwright": "5.1.1",
     "npm-run-all2": "9.1.0",
     "playwright": "1.65.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "storybook": "11.0.0",
     "typescript": "npm:@typescript/typescript6@6.0.2",
-    "vite": "8.3.8",
-    "vite-plus": "0.3.0",
-    "vitest": "4.1.12"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001",
+    "vite-plus": "1.8.0",
+    "vitest": "5.1.1"
   },
   "peerDependencies": {
     "storybook": "^11.0.0-0"
