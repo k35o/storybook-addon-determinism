@@ -1,6 +1,14 @@
 minimumReleaseAge: 10080
 minimumReleaseAgeExclude:
   - '@k8o/*'
+  # Storybook 11.0.0, out on 2026-12-01: the addon is tested against it before
+  # the 7-day window ends on 2026-12-08
+  - storybook@11.0.0
+  - '@storybook/addon-docs@11.0.0'
+  - '@storybook/addon-vitest@11.0.0'
+  - '@storybook/builder-vite@11.0.0'
+  - '@storybook/react@11.0.0'
+  - '@storybook/react-vite@11.0.0'
 
 blockExoticSubdeps: true
 verifyDepsBeforeRun: install
@@ -10,7 +18,7 @@ allowBuilds:
   esbuild: false
 
 overrides:
-  storybook: next
+  storybook: 11.0.0
 
 versioning:
   changelog:
