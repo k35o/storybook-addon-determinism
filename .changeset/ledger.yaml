@@ -10,3 +10,7 @@ storybook-addon-determinism@0.2.1:
   dir: ""
   intents:
     - factory-runtime-csf-import
+storybook-addon-determinism@0.3.0:
+  dir: ""
+  intents:
+    - storybook-11-support
