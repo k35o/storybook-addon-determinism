@@ -6,7 +6,8 @@ A [Storybook](https://storybook.js.org/) addon that **seeds the non-time entropy
 
 ## Requirements
 
-- Storybook `^10.0.0`
+- Storybook 11 (`^11.0.0-0`). Stay on 0.2.x for Storybook 10.
+- Node.js 22.12 or later
 - Renderer-agnostic — ships a preview decorator that works with any Storybook framework (React, Vue, Svelte, etc.)
 
 ## Installation
@@ -28,9 +29,9 @@ const config: StorybookConfig = {
 export default config;
 ```
 
-### With CSF factories (CSF Next)
+### With CSF 4
 
-If your project uses [CSF factories](https://storybook.js.org/docs/api/csf/csf-next), register the addon in `.storybook/preview.ts` instead of `main.ts`:
+If your project uses [CSF 4](https://storybook.js.org/docs/writing-stories/csf) (formerly CSF Next), register the addon in `.storybook/preview.ts` instead of `main.ts`:
 
 ```ts
 // .storybook/preview.ts
