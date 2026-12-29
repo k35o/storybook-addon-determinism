@@ -82,7 +82,7 @@ allowBuilds:
   esbuild: false
 
 overrides:
-  storybook: 11.0.8
+  storybook: 11.1.0
 
 versioning:
   changelog:
