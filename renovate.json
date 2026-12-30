@@ -16,8 +16,11 @@
       "groupName": "tsup dependencies"
     },
     {
-      "matchPackageNames": ["vite-plus"],
-      "groupName": "vite-plus dependencies"
+      "description": "vite-plus depends on the exact @voidzero-dev/vite-plus-core release that package.json aliases as vite, so the two move in one PR. A security update drops groupName and gets a branch of its own, so branchName is what keeps them together",
+      "matchPackageNames": ["vite-plus", "@voidzero-dev/vite-plus-core"],
+      "groupName": "vite-plus dependencies",
+      "separateMajorMinor": false,
+      "branchName": "renovate/vite-plus-dependencies"
     },
     {
       "matchPackageNames": ["/^@k8o/"],
